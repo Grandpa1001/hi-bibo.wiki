@@ -1,0 +1,1 @@
+Strona na której będzie podsumowywać milestony.
